@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Solve Quadratic Equation</title>
+</head>
+<body>
+    <script>
+        // 步骤1：3次prompt获取a、b、c
+        let a_str = prompt("Please enter coefficient a:");
+        let b_str = prompt("Please enter coefficient b:");
+        let c_str = prompt("Please enter coefficient c:");
+
+        // 步骤2：parseFloat转成数字
+        let a = parseFloat(a_str);
+        let b = parseFloat(b_str);
+        let c = parseFloat(c_str);
+
+        // 步骤3：计算delta（题目假设delta≥0，a>0）
+        let delta = b * b - 4 * a * c;
+
+        // 步骤4：计算x1和x2
+        let x1 = (-b + Math.sqrt(delta)) / 2 / a;
+        let x2 = (-b - Math.sqrt(delta)) / 2 / a;
+
+        // 步骤5：alert弹窗展示结果
+        alert("x1 = " + x1 + ", x2 = " + x2);
+
+        // 步骤6：console.log控制台输出结果
+        console.log("x1 = " + x1 + ", x2 = " + x2);
+    </script>
+</body>
+</html>
